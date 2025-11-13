@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+env/
+venv/
+.venv/
+conda/
+*.conda
+
+# Large model checkpoints
+checkpoints/
+img2word_checkpoints/
+*.pt
+
+# Data & outputs
+codes/
+out/
+sequences/
+web_tmp/
+tmp/
+temp/
+*.npz
+*.png
+*.jpg
+*.jpeg
+*.txt
+
+# System files
+.DS_Store
+Thumbs.db
